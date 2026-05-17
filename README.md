@@ -333,11 +333,11 @@ ISC License - See LICENSE file for details
 
 **Nikhil Tiwari**
 - GitHub: [@nikhil-tiwari26](https://github.com/nikhil-tiwari26)
-- Email: nikhiltiwari@example.com
+- Email: nikhilt6395@gmail.com
 
 ## 🆘 Support & Feedback
 
-- 📧 Email: support@vibemeet.com
+- 📧 Email: nikhilt6395@gmail.com
 - 💬 GitHub Issues: [Report a bug](https://github.com/nikhil-tiwari26/vibemeet-app/issues)
 - 📱 Twitter: [@VibeMeet](https://twitter.com/vibemeet)
 
